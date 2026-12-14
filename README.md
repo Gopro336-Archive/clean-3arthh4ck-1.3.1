@@ -16,4 +16,4 @@ Here is the Phobos/3arthh4ck 1.3.1 jar file. I have thoughly searched it for any
 
 [BUILDABLE-SRC](https://github.com/Gopro336/3arthh4ck_1.3.1-BUILDABLE-SRC)
 
-![Pic](https://github.com/Gopro336/clean-3arthhack-1.3.1/blob/main/3arthhack.png)
+![Pic](3arthhack.png)
